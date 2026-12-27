@@ -3,6 +3,7 @@ import { Hind_Siliguri, Inter } from "next/font/google";
 import { site } from "@/config/site";
 import { locales } from "@/i18n/config";
 import { getDictionary, getLocale } from "@/i18n/dictionaries";
+import { FestiveBanner } from "@/components/layout/FestiveBanner";
 import { Footer } from "@/components/layout/Footer";
 import { Header } from "@/components/layout/Header";
 import { PreviewRibbon } from "@/components/layout/PreviewRibbon";
@@ -64,6 +65,7 @@ export default async function LocaleLayout({ children }: LayoutProps<"/[locale]"
         {site.isPlaceholder && <PreviewRibbon text={d.preview.ribbon} />}
         <TopBar locale={locale} d={d} />
         <Header locale={locale} d={d} />
+        <FestiveBanner locale={locale} d={d} />
         <main id="main">{children}</main>
         <Footer locale={locale} d={d} />
         <StickyActionBar locale={locale} d={d} />

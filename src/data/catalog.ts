@@ -21,6 +21,14 @@ export const industries = [
   { slug: "healthcare", icon: "hospital" },
 ] as const satisfies readonly { slug: string; icon: IconName }[];
 
+export type IndustrySlug = (typeof industries)[number]["slug"];
+
+export const caseStudySlugs = ["rmg-audit-gazipur", "corporate-hq-gulshan"] as const;
+export type CaseStudySlug = (typeof caseStudySlugs)[number];
+
+export const newsSlugs = ["eid-holiday-security-plan", "fire-safety-refresher-2026"] as const;
+export type NewsSlug = (typeof newsSlugs)[number];
+
 /** 8 divisions, 64 districts. `office` marks where the company has an office (placeholder). */
 export const divisions = [
   { key: "dhaka", districts: 13, office: "hq" },
@@ -44,22 +52,5 @@ export const mainNav = [
   { key: "contact", path: "/contact" },
 ] as const;
 
-/** Routes in the sitemap that are built in later milestones. They render a "coming next" page for now. */
-export const plannedRoutes = [
-  "about",
-  "about/licences",
-  "about/management",
-  "industries",
-  ...industries.map((i) => `industries/${i.slug}` as const),
-  "training",
-  "clients",
-  "coverage",
-  "careers",
-  "careers/apply-guard",
-  "quote",
-  "faq",
-  "news",
-  "contact",
-  "privacy",
-  "terms",
-] as const;
+/** All planned sitemap routes are now implemented; empty tuple kept for catch-all safety. */
+export const plannedRoutes = [] as const;

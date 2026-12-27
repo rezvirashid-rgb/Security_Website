@@ -12,6 +12,7 @@ import { Container } from "@/components/ui/Container";
 import { Icon } from "@/components/ui/Icon";
 import { CTABand } from "@/components/sections/CTABand";
 import { PageHeader } from "@/components/sections/PageHeader";
+import { GuardKitInspector3D } from "@/components/three/GuardKitInspector3D";
 
 /**
  * Every valid slug is prerendered by generateStaticParams. Navigations may wait for the
@@ -100,6 +101,10 @@ export default async function ServicePage({ params }: PageProps<"/[locale]/servi
                     </div>
                   ))}
                 </dl>
+              </section>
+
+              <section>
+                <GuardKitInspector3D d={d} />
               </section>
 
               <section>

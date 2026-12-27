@@ -1,5 +1,6 @@
+import Link from "next/link";
 import { site } from "@/config/site";
-import type { Locale } from "@/i18n/config";
+import { localePath, type Locale } from "@/i18n/config";
 import type { Dictionary } from "@/i18n/dictionaries";
 import { Container } from "@/components/ui/Container";
 import { Icon } from "@/components/ui/Icon";
@@ -29,6 +30,13 @@ export function TopBar({ locale, d }: { locale: Locale; d: Dictionary }) {
           </a>
         </div>
         <div className="flex items-center gap-4">
+          <Link
+            href={localePath(locale, "/portal")}
+            className="inline-flex items-center gap-1.5 rounded-md border border-gold-500/40 bg-gold-500/10 px-2.5 py-1 font-semibold text-gold-300 hover:bg-gold-500/20"
+          >
+            <Icon name="user-check" className="size-3.5" />
+            {d.portal.navLabel}
+          </Link>
           <span className="hidden xl:inline">
             <TodayDate locale={locale} />
           </span>

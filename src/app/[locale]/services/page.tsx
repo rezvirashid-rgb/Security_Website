@@ -10,6 +10,7 @@ import { CTABand } from "@/components/sections/CTABand";
 import { PageHeader } from "@/components/sections/PageHeader";
 import { ProcessSteps } from "@/components/sections/ProcessSteps";
 import { ServiceGrid } from "@/components/sections/ServiceGrid";
+import { SiteExplorer3D } from "@/components/three/SiteExplorer3D";
 
 export async function generateMetadata(): Promise<Metadata> {
   const [locale, d] = await Promise.all([getLocale(), getDictionary()]);
@@ -44,6 +45,11 @@ export default async function ServicesPage() {
               </ButtonLink>
             </div>
           </div>
+        </Container>
+      </section>
+      <section className="bg-white py-14 lg:py-20">
+        <Container>
+          <SiteExplorer3D d={d} />
         </Container>
       </section>
       <ProcessSteps locale={locale} d={d} />

@@ -244,57 +244,191 @@
       "factory-industrial": {
         "title": "Factory & Industrial Security",
         "summary": "Gate control, goods in/out registers, female guards and documentation ready for buyer audits.",
+        "intro": "Industrial plants and export factories need disciplined gatekeeping alongside written audit trails. We deploy trained male and female guards who enforce material-gate controls, fire-exit discipline and buyer-audit documentation.",
         "included": [
           "Guards at main gates, warehouses and loading areas",
           "Worker entry, exit and searches, with female guards for female workers",
           "Goods and vehicle in/out registers",
           "Written records for buyer and compliance audits"
         ],
-        "idealFor": ["Garment factories", "Textile mills", "Pharmaceutical plants", "Warehouses and depots"]
+        "idealFor": ["Garment factories", "Textile mills", "Pharmaceutical plants", "Warehouses and depots"],
+        "deployment": [
+          { "label": "Shifts", "value": "8-hour or 12-hour shifts aligned to factory production schedules" },
+          { "label": "Supervision", "value": "Dedicated post commander on large sites plus surprise night checks" },
+          { "label": "Female guards", "value": "Trained female guards stationed at women worker entry/exit lanes" },
+          { "label": "Audit logs", "value": "Gate pass, vehicle, visitor and fire-exit inspection registers" },
+          { "label": "Time to deploy", "value": "Typically 3 to 5 days depending on total headcount" }
+        ],
+        "vetting": [
+          "National ID verification",
+          "Police verification",
+          "Medical fitness check",
+          "Reference checks",
+          "Firefighting & emergency exit drill",
+          "Respectful worker-search protocol"
+        ],
+        "reporting": [
+          "Daily vehicle & goods movement summary",
+          "Fire-exit & extinguisher readiness checklist",
+          "Immediate escalation of any perimeter or safety anomaly",
+          "Monthly compliance pack for factory management"
+        ],
+        "pricing": "Quoted per guard per month based on shift structure, female-guard ratio and factory perimeter size after a free site survey.",
+        "faqs": [
+          { "q": "Do your gate records support RMG buyer audits?", "a": "Yes. Our visitor, vehicle, material-gate and fire-exit registers follow clean written formats reviewed during compliance audits." },
+          { "q": "Can you cover Eid and long factory shutdowns?", "a": "Yes. We provide extra temporary guards over Eid-ul-Fitr and Eid-ul-Azha holidays when factories are closed." }
+        ]
       },
       "corporate-office": {
         "title": "Corporate & Office Security",
         "summary": "Reception and visitor management, entry control and after-hours patrols.",
+        "intro": "Corporate lobbies demand guards who balance courteous hospitality with firm access control. Our office personnel greet guests professionally, verify IDs, manage deliveries and patrol floors after hours.",
         "included": [
           "Courteous, trained guards at reception and lobby",
           "Visitor register and ID checks",
           "Parking and lift lobby control",
           "Regular after-hours patrols"
         ],
-        "idealFor": ["Corporate offices", "Multinationals", "NGO offices", "Shopping and commercial buildings"]
+        "idealFor": ["Corporate offices", "Multinationals", "NGO offices", "Shopping and commercial buildings"],
+        "deployment": [
+          { "label": "Shifts", "value": "8-hour business-day concierge shifts plus 24/7 lobby & basement cover" },
+          { "label": "Turnout", "value": "Tailored corporate uniform, bilingual greeting etiquette and ID badge" },
+          { "label": "Supervision", "value": "Regular supervisor visits and weekly logbook sign-offs" },
+          { "label": "Communication", "value": "Bangla and working English for front-desk visitor handling" },
+          { "label": "Time to deploy", "value": "Within 72 hours for standard office posts" }
+        ],
+        "vetting": [
+          "National ID verification",
+          "Police verification",
+          "Medical examination",
+          "Front-desk communication screening",
+          "Access-control & visitor badge SOP",
+          "Fire evacuation marshal basics"
+        ],
+        "reporting": [
+          "Daily visitor & courier register",
+          "After-hours floor & server-room door check log",
+          "Parking & basement incident notes",
+          "Monthly service & attendance report"
+        ],
+        "pricing": "Billed per guard per month according to shift hours and bilingual reception requirements, confirmed in writing after a site visit.",
+        "faqs": [
+          { "q": "Can guards communicate with international visitors?", "a": "Yes. For multinational and NGO offices we assign guards trained in polite English visitor registration." },
+          { "q": "How do you handle couriers and deliveries?", "a": "All deliveries are logged at the ground reception or parcel desk so unauthorised couriers do not enter office floors." }
+        ]
       },
       "bank-atm": {
         "title": "Bank & ATM Security",
         "summary": "Trained guards for branches and ATM booths, with set opening and closing protocols.",
+        "intro": "Branches and 24-hour ATM vestibules require high alertness, disciplined opening/closing routines and rapid incident escalation. Our guards are briefed on banking-hall crowd flow and booth vigilance.",
         "included": [
           "Guards at the branch entrance and banking hall",
           "24-hour guarding of ATM booths",
           "Set protocols for branch opening and closing",
           "Immediate alerts on suspicious activity"
         ],
-        "idealFor": ["Bank branches", "ATM booths", "Financial institutions", "Mobile banking agent points"]
+        "idealFor": ["Bank branches", "ATM booths", "Financial institutions", "Mobile banking agent points"],
+        "deployment": [
+          { "label": "Shifts", "value": "Daytime branch cover plus 24/7 rotational ATM booth shifts" },
+          { "label": "Supervision", "value": "Night mobile-supervisor checks across clustered ATM booths" },
+          { "label": "Equipment", "value": "Uniform, high-lumen torch, whistle, emergency contact card" },
+          { "label": "Protocols", "value": "Strict branch opening/closing verification with branch manager" },
+          { "label": "Time to deploy", "value": "48 to 72 hours after branch inspection" }
+        ],
+        "vetting": [
+          "National ID verification",
+          "Police verification",
+          "Medical & eyesight check",
+          "Previous employer reference check",
+          "ATM tampering & skimming awareness",
+          "Emergency hotline escalation drill"
+        ],
+        "reporting": [
+          "ATM booth hourly cleanliness & integrity log",
+          "Branch opening and closing sign-off register",
+          "Immediate phone alert to branch & 24/7 ops desk",
+          "Monthly branch inspection summary"
+        ],
+        "pricing": "Per guard per month based on daytime branch vs 24-hour ATM booth rotation. Note: we provide unarmed manpower guarding only.",
+        "faqs": [
+          { "q": "Do you provide armed gunmen?", "a": "No. In line with our manpower-guarding scope and Bangladesh regulations on personal firearm licences, we deploy trained unarmed guards only." },
+          { "q": "How are night-shift ATM guards checked?", "a": "Field supervisors conduct unannounced night visits and verify logbook entries across each assigned booth." }
+        ]
       },
       "residential": {
         "title": "Residential & Apartment Security",
         "summary": "Gates, visitor entry, parking and night patrols for apartments and housing societies.",
+        "intro": "Families and housing societies rely on steady, trustworthy guards who know residents politely yet verify every unknown visitor, contractor and delivery rider at the gate.",
         "included": [
           "Guards at the main gate, day and night",
           "Visitor and delivery entry register",
           "Regular patrols of parking and rooftop areas",
           "Extra guards over Eid and long holidays"
         ],
-        "idealFor": ["Apartment buildings", "Housing societies", "Private homes", "Projects under construction"]
+        "idealFor": ["Apartment buildings", "Housing societies", "Private homes", "Projects under construction"],
+        "deployment": [
+          { "label": "Shifts", "value": "24/7 two-shift or three-shift gate coverage" },
+          { "label": "Intercom & gate", "value": "Resident verification before allowing visitors or tradespeople inside" },
+          { "label": "Night patrol", "value": "Hourly basement, generator room and rooftop checks" },
+          { "label": "Holiday cover", "value": "Additional guards available during Eid when residents travel" },
+          { "label": "Time to deploy", "value": "Within 48 to 72 hours" }
+        ],
+        "vetting": [
+          "National ID verification",
+          "Police verification",
+          "Medical examination",
+          "Permanent address & family reference check",
+          "Polite resident-communication training",
+          "Fire & lift-emergency response basics"
+        ],
+        "reporting": [
+          "Visitor, domestic-help & courier register",
+          "Vehicle & overnight guest parking log",
+          "Supervisor visit notes shared with flat owners' committee",
+          "Monthly billing & attendance statement"
+        ],
+        "pricing": "Quoted per guard per month tailored to gate count and building size, with relief guards included so posts stay covered.",
+        "faqs": [
+          { "q": "Can guards manage parcel and food deliveries?", "a": "Yes. Guards log delivery riders at the gate and confirm via intercom or building rules before granting access." },
+          { "q": "Can we hire extra guards only for Eid holidays?", "a": "Yes, existing and new residential clients can request short-term Eid holiday surge cover." }
+        ]
       },
       "event-security": {
         "title": "Event Security & Crowd Management",
         "summary": "Entry control and crowd management for weddings, conferences, fairs and corporate events.",
+        "intro": "Short-term events require calm, well-presented stewards and guards who keep queues orderly, verify invitations, protect VIP zones and coordinate parking without creating friction.",
         "included": [
           "Ticket and invitation checks at entrances",
           "Crowd control and queue management",
           "VIP area and stage security",
           "Parking and vehicle control"
         ],
-        "idealFor": ["Weddings and social events", "Conferences and seminars", "Trade fairs", "Corporate events"]
+        "idealFor": ["Weddings and social events", "Conferences and seminars", "Trade fairs", "Corporate events"],
+        "deployment": [
+          { "label": "Duration", "value": "Single-day, multi-day or evening event shifts" },
+          { "label": "Team mix", "value": "Male & female guards plus an on-site team supervisor" },
+          { "label": "Briefing", "value": "Pre-event venue walkthrough and emergency-exit briefing" },
+          { "label": "Dress code", "value": "Formal uniform or smart event-marshal attire as requested" },
+          { "label": "Lead time", "value": "Book at least 3 to 5 days ahead (earlier for large fairs)" }
+        ],
+        "vetting": [
+          "National ID verification",
+          "Police verification",
+          "Medical fitness check",
+          "Crowd-etiquette & de-escalation briefing",
+          "VIP & stage perimeter discipline",
+          "Fire-exit & medical-aid coordination"
+        ],
+        "reporting": [
+          "On-site supervisor radio coordination",
+          "Entry count & incident log if requested",
+          "Post-event handover debrief with organiser"
+        ],
+        "pricing": "Quoted per event shift based on guest count, venue entrances and required hours.",
+        "faqs": [
+          { "q": "Do you provide female guards for wedding or fair bag checks?", "a": "Yes, trained female guards are routinely included for women guests' entry lanes." },
+          { "q": "Can you manage VIP parking and drop-off lanes?", "a": "Yes, dedicated traffic marshals coordinate guest drop-off and VIP vehicle zones." }
+        ]
       }
     }
   },
@@ -338,5 +472,837 @@
     "privacy": "Privacy Policy",
     "terms": "Terms of Service",
     "copyright": "© {year} {name}. All rights reserved."
+  },
+  "industriesPage": {
+    "hub": {
+      "title": "Industries We Serve",
+      "lead": "Sector-specific guarding protocols shaped for Bangladesh's factories, banks, offices, housing societies, campuses and hospitals.",
+      "whyTitle": "Why sector experience matters",
+      "whyText": "A garment factory gate during shift change has completely different risks from a bank ATM vestibule or an emergency hospital entrance. We train guards on the exact SOPs your sector demands."
+    },
+    "detail": {
+      "riskTitle": "Key sector risks",
+      "approachTitle": "Our guarding approach",
+      "complianceTitle": "Compliance & audit readiness",
+      "servicesTitle": "Recommended services",
+      "related": "Other industries",
+      "asideTitle": "Request a sector assessment",
+      "asideText": "Arrange a free physical site survey tailored to your industry compliance requirements."
+    },
+    "items": {
+      "rmg-garments": {
+        "title": "RMG & Textiles",
+        "summary": "Buyer-audit-ready factory guarding, female worker search lanes, material-gate logs and fire-exit watch.",
+        "intro": "Export-oriented garment and textile plants face strict international buyer audits alongside high-volume shift changes and raw-material logistics. Our guards maintain disciplined gates and clean written logs.",
+        "risks": [
+          "Unrecorded goods movement or fabric/accessory pilferage at loading bays",
+          "Blocked emergency fire exits or uninspected fire equipment",
+          "Shift-change congestion at main worker gates",
+          "Unattended factories during Eid and long public holidays"
+        ],
+        "approach": [
+          "Trained female guards for respectful search lanes of female workers",
+          "Dual-check material-gate and vehicle pass register",
+          "Hourly fire-exit and extinguisher-seal verification rounds",
+          "24/7 holiday surge deployment plans for Eid shutdowns"
+        ],
+        "compliance": [
+          "Structured visitor, vehicle and fire-watch logs ready for BSCI / buyer compliance audits",
+          "Zero child-labour and verified labour-welfare payroll practices for deployed guards"
+        ],
+        "recommended": ["factory-industrial", "manned-guarding"]
+      },
+      "banking": {
+        "title": "Banking & Financial Institutions",
+        "summary": "Disciplined branch entry control, opening/closing routines and 24-hour ATM booth vigilance.",
+        "intro": "Financial institutions need alert, neatly turned-out unarmed guards who manage branch queues smoothly and keep ATM vestibules safe around the clock.",
+        "risks": [
+          "Branch opening/closing vulnerability windows",
+          "ATM vestibule tampering, loitering or skimming attempts at night",
+          "High customer congestion on pension or utility-bill days"
+        ],
+        "approach": [
+          "Strict two-person opening and closing perimeter checks",
+          "Round-the-clock rotational guarding for ATM booths with night supervisor checks",
+          "Calm customer-queue guidance inside busy banking halls"
+        ],
+        "compliance": [
+          "Police-verified personnel with clean reference history",
+          "Immediate telephone escalation protocol to branch leadership and 24/7 ops desk"
+        ],
+        "recommended": ["bank-atm", "manned-guarding"]
+      },
+      "corporate": {
+        "title": "Corporate & Multinational Offices",
+        "summary": "Courteous concierge guarding, visitor badge verification, basement parking and after-hours patrols.",
+        "intro": "Your lobby guard is the first face visitors and partners meet. We pair professional hospitality with thorough access control and after-hours floor checks.",
+        "risks": [
+          "Tailgating through office turnstiles or unlogged visitors",
+          "Unverified parcel and food-delivery couriers reaching work floors",
+          "Unlocked server rooms or balconies after office hours"
+        ],
+        "approach": [
+          "Smartly uniformed front-desk guards trained in Bangla and working English",
+          "Digital or written visitor-pass and courier-drop control",
+          "Scheduled evening patrols of stairwells, server rooms and basement parking"
+        ],
+        "compliance": [
+          "PDPO-aligned minimal visitor log handling",
+          "Fire-warden support during building evacuation drills"
+        ],
+        "recommended": ["corporate-office", "event-security"]
+      },
+      "real-estate": {
+        "title": "Real Estate & Housing",
+        "summary": "24/7 gate control, intercom verification, parking management and construction-site protection.",
+        "intro": "Residential towers, housing societies and active construction sites depend on dependable guards who protect families and building materials day and night.",
+        "risks": [
+          "Unverified contractors, delivery riders or strangers entering residential floors",
+          "Basement parking and rooftop security blind spots at night",
+          "Construction material theft at developing projects"
+        ],
+        "approach": [
+          "Intercom/resident confirmation before admitting visitors or tradespeople",
+          "Night patrol logs covering basements, generator rooms and rooftops",
+          "Dedicated Eid holiday guard reinforcement for empty apartments"
+        ],
+        "compliance": [
+          "Permanent address & NID verification before guard posting",
+          "Clear monthly attendance & supervisor visit summaries for housing committees"
+        ],
+        "recommended": ["residential", "manned-guarding"]
+      },
+      "education": {
+        "title": "Education",
+        "summary": "Child-safe campus gatekeeping, parent pick-up coordination and respectful student-friendly vigilance.",
+        "intro": "Schools, colleges and universities require alert guards who keep campuses safe from unauthorised entry while remaining warm, patient and respectful toward students and parents.",
+        "risks": [
+          "School-start and dismissal traffic and pick-up crowding",
+          "Unauthorised visitors entering classroom blocks or hostels",
+          "After-hours laboratory and equipment protection"
+        ],
+        "approach": [
+          "Strict guardian/visitor pass checks and parent pick-up lane management",
+          "Female guards supporting girls' schools and women's hostel gates",
+          "Quiet night patrols of administrative blocks and computer labs"
+        ],
+        "compliance": [
+          "Enhanced background, police and reference vetting",
+          "De-escalation and student-safe conduct training"
+        ],
+        "recommended": ["manned-guarding", "event-security"]
+      },
+      "healthcare": {
+        "title": "Hospitals & Healthcare",
+        "summary": "Empathetic emergency-gate control, visitor-hour enforcement and calm crowd management.",
+        "intro": "Hospitals operate 24/7 under emotional pressure. Guards must keep emergency ambulance lanes clear, enforce visiting hours politely and protect medical staff without aggression.",
+        "risks": [
+          "Ambulance bay congestion and emotional crowds near emergency departments",
+          "Unauthorised access to ICU, maternity wards or pharmacy stores",
+          "Night-shift safety for doctors, nurses and female staff"
+        ],
+        "approach": [
+          "Trained de-escalation and empathetic communication under stress",
+          "Clear ambulance-lane marshalling and ward visitor-pass checks",
+          "Female guards assigned to maternity, female wards and staff gates"
+        ],
+        "compliance": [
+          "Medical fitness, infection-awareness and fire-evacuation drill readiness",
+          "24/7 rapid supervisor escalation during crowd incidents"
+        ],
+        "recommended": ["manned-guarding", "corporate-office"]
+      }
+    }
+  },
+  "aboutPage": {
+    "overview": {
+      "title": "About Us",
+      "lead": "A licensed Bangladeshi private security provider built on military-grade discipline, verifiable compliance and fair treatment of every guard.",
+      "storyTitle": "Who we are",
+      "story": [
+        "Bangladesh's security sector includes hundreds of operators, yet corporate buyers and families often struggle to tell licensed, compliant firms apart from informal agencies. We exist to close that trust gap with verifiable paperwork, trained personnel and accountable supervision.",
+        "Led by retired armed-forces officers and experienced civilian operations managers, every deployment follows written standard operating procedures—from background vetting and pre-deployment training to surprise night inspections and on-time guard payroll."
+      ],
+      "valuesTitle": "Our operating principles",
+      "values": [
+        { "title": "Verifiable legality", "text": "Every licence, tax registration and vetting step is documented and ready for client inspection." },
+        { "title": "Dignity & welfare for guards", "text": "Guards receive timely wages, festival bonuses and proper leave—lowering turnover and protecting site continuity." },
+        { "title": "Zero recruitment fees", "text": "We never charge job seekers a single taka to join, protecting rural applicants from middleman scams." }
+      ],
+      "linksTitle": "Explore our credentials",
+      "links": [
+        { "label": "Licences & Certifications", "desc": "View our Home Ministry licence, trade registration, TIN, BIN and vetting process.", "path": "/about/licences" },
+        { "label": "Management Team", "desc": "Read the Managing Director's full message and meet our leadership structure.", "path": "/about/management" },
+        { "label": "Our Clients", "desc": "See how we handle client confidentiality and read sector case studies.", "path": "/clients" }
+      ]
+    },
+    "licences": {
+      "title": "Licences & Certifications",
+      "lead": "Every claim we make can be evidenced on request during procurement or compliance audits.",
+      "note": "Placeholder licence numbers are shown during design preview. Real verified numbers and scan copies are supplied by the company before launch.",
+      "items": [
+        { "label": "Private Security Services Licence", "authority": "Ministry of Home Affairs (via DMP / concerned authority)", "status": "Placeholder — replace with real licence no." },
+        { "label": "Trade Licence", "authority": "City Corporation (DNCC / DSCC)", "status": "Placeholder — replace with real licence no." },
+        { "label": "Tax Identification Number (TIN)", "authority": "National Board of Revenue (NBR)", "status": "Placeholder — replace with real TIN" },
+        { "label": "VAT / Business Identification (BIN)", "authority": "National Board of Revenue (NBR)", "status": "Placeholder — replace with real BIN" }
+      ],
+      "vettingTitle": "6-Step Guard Vetting & Deployment Gate",
+      "vettingText": "No guard is assigned to a client site until all six steps are logged internally (with personal identity documents protected under the Personal Data Protection Ordinance 2025).",
+      "vettingSteps": [
+        "National ID (NID) authenticity verification",
+        "Police clearance & permanent-address check",
+        "Medical, vision & physical fitness screening",
+        "Two personal / previous-employer reference checks",
+        "Pre-deployment classroom & drill induction",
+        "Fire-safety, visitor-register & emergency sign-off"
+      ]
+    },
+    "management": {
+      "title": "Management Team",
+      "lead": "Experienced ex-forces leadership paired with dedicated civilian field supervisors.",
+      "mdFullTitle": "Full Message from the Managing Director",
+      "mdFull": [
+        "Security is not merely standing at a gate; it is a relationship of trust between the client, the guard and the supervisor who stands behind both.",
+        "Years of service in the armed forces taught me that lasting reliability comes from clear standards, regular inspection and looking after the welfare of the people on duty. When a guard is trained properly, treated with respect and paid on time, they protect your premises with pride.",
+        "Every document, licence and procedure we publish on this website reflects that commitment to transparency."
+      ],
+      "teamTitle": "Leadership Structure (Sample Placeholders)",
+      "teamNote": "Real names, retired ranks, service backgrounds and consented portraits will replace these placeholders before launch.",
+      "members": [
+        { "name": "Major (Retd.) [Name]", "rank": "Managing Director", "bio": "Leads corporate strategy, client accountability and senior compliance oversight.", "photo": "Photo slot: Managing Director" },
+        { "name": "[Name]", "rank": "Head of Operations", "bio": "Oversees 24/7 control desk, field handlers, surprise night inspections and rapid relief.", "photo": "Photo slot: Head of Operations" },
+        { "name": "[Name]", "rank": "Chief Training Instructor", "bio": "Directs induction curriculum, fire drills, female-guard search SOPs and refresher courses.", "photo": "Photo slot: Chief Training Instructor" }
+      ]
+    }
+  },
+  "clientsPage": {
+    "title": "Our Clients & Case Studies",
+    "lead": "We publish client logos and testimonials strictly with written permission to respect every partner's security confidentiality.",
+    "permissionNote": "Logo and testimonial slots remain open until signed client consent letters are on file.",
+    "logosTitle": "Client Logo Wall (Consent Pending)",
+    "testimonialsTitle": "Client Testimonials (Consent Pending)",
+    "caseStudiesTitle": "Illustrative Sector Case Studies (Sample Scenarios)",
+    "caseStudiesLead": "Representative operational blueprints showing how our guarding model solves real Bangladeshi site challenges.",
+    "readCase": "Read case study",
+    "caseStudies": {
+      "rmg-audit-gazipur": {
+        "title": "RMG Export Factory Gate & Audit Readiness — Gazipur",
+        "sector": "RMG & Textiles",
+        "location": "Gazipur Industrial Belt (Sample)",
+        "summary": "Restructuring multi-gate worker entry, female search lanes and fire-exit logbooks to pass international buyer compliance audits.",
+        "challenge": "An export garment facility faced shift-change bottlenecks at two gates, inconsistent material-out passes and audit observations on emergency exit monitoring.",
+        "solution": "Deployed a balanced team of male and female guards under an on-site post supervisor, introduced structured dual-signature gate registers and hourly fire-exit patrol checks.",
+        "outcomes": [
+          "Clean visitor, vehicle and fire-exit registers prepared for buyer inspections",
+          "Smooth, respectful worker screening during 8-hour shift handovers",
+          "Pre-planned Eid holiday reinforcement schedule"
+        ],
+        "disclaimer": "Sample scenario: illustrative operational blueprint pending real consented client case data."
+      },
+      "corporate-hq-gulshan": {
+        "title": "Multi-Tenant Corporate Tower Access & Reception — Dhaka",
+        "sector": "Corporate & Multinational",
+        "location": "Gulshan / Banani (Sample)",
+        "summary": "Combining bilingual front-desk visitor management with disciplined after-hours floor and parking patrols.",
+        "challenge": "High daily visitor and courier volume led to tailgating into lift lobbies and unlogged after-hours maintenance entry.",
+        "solution": "Stationed reception-trained guards at the ground lobby with mandatory visitor-pass exchange, dedicated courier logging and scheduled overnight patrols.",
+        "outcomes": [
+          "100% visitor and parcel registration at ground reception",
+          "Documented night inspection logs covering basement parking and rooftops",
+          "Zero unscheduled post vacancies via standby relief coverage"
+        ],
+        "disclaimer": "Sample scenario: illustrative operational blueprint pending real consented client case data."
+      }
+    }
+  },
+  "careersPage": {
+    "hub": {
+      "title": "Careers — Join Our Security Team",
+      "lead": "Dignified employment, timely salary, festival bonuses, training and clear supervisor promotion paths.",
+      "welfareTitle": "What we commit to every guard",
+      "welfare": [
+        "Monthly salary paid on schedule without hidden deductions",
+        "Two Eid / festival bonuses and entitled leave coverage",
+        "Free company-provided induction, fire-safety & refresher training",
+        "Clear progression from Guard to Senior Post Guard and Field Supervisor"
+      ],
+      "openingsTitle": "Current Recruitment Tracks (Sample)",
+      "openings": [
+        { "slug": "security-guard", "title": "Security Guard (Male & Female)", "location": "Dhaka, Gazipur, Narayanganj, Chattogram", "shift": "8 hr / 12 hr rotational", "pay": "Confirmed at interview (labour-law compliant)", "summary": "Age 18–45, minimum SSC, physically fit. Ex-armed forces, BGB, Police and Ansar-VDP preferred." },
+        { "slug": "field-supervisor", "title": "Field Supervisor / Handler", "location": "Dhaka & Chattogram Zones", "shift": "Rotational field inspection", "pay": "Based on experience & rank", "summary": "Retired JCO/NCO or experienced senior supervisor to inspect sites, mentor guards and coordinate with clients." }
+      ]
+    },
+    "apply": {
+      "title": "Apply as a Security Guard",
+      "lead": "A short, safe online application. We never collect NID copies or charge any fee online.",
+      "stepsTitle": "How recruitment works",
+      "steps": [
+        "Submit this short form or call our recruitment desk.",
+        "Attend an in-person interview at our Dhaka or Chattogram office with original papers.",
+        "Complete medical, police verification and induction training before deployment."
+      ],
+      "walkInTitle": "Walk-in Interviews",
+      "walkInText": "Prefer applying in person? Visit our Dhaka or Chattogram office Saturday to Thursday with your original NID and SSC certificate.",
+      "walkInHours": "Sat–Thu, 10:00 AM – 4:00 PM",
+      "formTitle": "Quick Guard Application",
+      "formNote": "Data minimisation notice: Do not enter your NID number here. Original documents are verified only in person at interview.",
+      "fields": {
+        "name": "Full name",
+        "mobile": "Mobile number (e.g. 017XXXXXXXX)",
+        "district": "Home district",
+        "age": "Age (18–45)",
+        "height": "Height (e.g. 5 ft 7 in)",
+        "education": "Highest education (e.g. SSC / HSC)",
+        "exService": "Ex-service background",
+        "exServiceOptions": ["Civilian", "Retired Army / Navy / Air Force", "Retired BGB / Police", "Ansar-VDP Trained"],
+        "preferredArea": "Preferred duty location (e.g. Dhaka, Gazipur, Chattogram)",
+        "consent": "I consent to my contact details being used solely for recruitment screening under the Privacy Policy.",
+        "submit": "Submit Application (Preview)"
+      },
+      "submittedTitle": "Application Preview Recorded",
+      "submittedText": "In this design preview, applications are validated locally without storing personal data on a server. Once live, our recruitment officer will call you within 2 working days. You can also call our verified hotline directly.",
+      "refLabel": "Preview Reference",
+      "privacyNotice": "Protected under our data minimisation policy — zero recruitment fees ever charged."
+    }
+  },
+  "faqPage": {
+    "title": "Frequently Asked Questions",
+    "lead": "Clear answers for corporate procurement teams, residential committees and guard applicants.",
+    "groups": [
+      {
+        "title": "For Organisations & Residential Clients",
+        "items": [
+          { "q": "How fast can you deploy guards after we request a quote?", "a": "Standard deployments start within 72 hours of a free site survey and signed service agreement. Urgent short-term requests can be arranged faster via our 24/7 hotline." },
+          { "q": "Do you supply female security guards?", "a": "Yes. Trained female guards are available for garment factories, corporate receptions, hospitals, girls' campuses and social/corporate events." },
+          { "q": "What happens if an assigned guard falls sick or takes leave?", "a": "We maintain trained relief guards so leave or unexpected absence is covered without leaving your post unguarded." },
+          { "q": "Do you provide armed guards or gunmen?", "a": "No. Our scope is strictly unarmed professional manpower guarding, supervision and crowd management in compliance with Bangladesh regulations." }
+        ]
+      },
+      {
+        "title": "Compliance, Vetting & Supervision",
+        "items": [
+          { "q": "What checks do guards pass before reaching our site?", "a": "Every guard undergoes National ID verification, police verification, medical screening, reference checks and pre-deployment training." },
+          { "q": "How do you supervise night shifts?", "a": "Field supervisors conduct unannounced day and night site inspections, signing the post logbook and reporting any gap to our 24/7 operations desk." },
+          { "q": "Are salaries, festival bonuses and leave handled by you?", "a": "Yes. All guards are our employees; we handle wages, bonuses and statutory obligations, and issue one clean monthly invoice." }
+        ]
+      },
+      {
+        "title": "For Guard Candidates",
+        "items": [
+          { "q": "Is there any fee or deposit to apply for a guard job?", "a": "Never. We charge zero recruitment or training fees. If anyone asks for money in our name, report it immediately to our hotline." },
+          { "q": "Should I upload my NID or certificates online?", "a": "No. We never ask for NID photos or sensitive documents online; bring originals only to an official office interview." }
+        ]
+      }
+    ]
+  },
+  "newsPage": {
+    "title": "News & Operational Notices",
+    "lead": "Seasonal deployment advisories, training updates and company announcements.",
+    "readMore": "Read notice",
+    "backToNews": "Back to all notices",
+    "sampleNotice": "Sample preview notice — replace with dated company announcements before launch.",
+    "items": {
+      "eid-holiday-security-plan": {
+        "title": "Eid Holiday Surge Security Planning for Factories & Apartments",
+        "date": "Sample Notice · Seasonal",
+        "category": "Operational Advisory",
+        "summary": "Book temporary Eid holiday relief guards early to cover factory shutdowns, warehouses and empty apartment blocks.",
+        "body": [
+          "During Eid-ul-Fitr and Eid-ul-Azha holidays, factories, commercial offices and residential apartments experience extended low-occupancy periods when theft and fire-monitoring risks increase.",
+          "Existing and new clients can request short-term Eid holiday guard coverage, extra night supervisor rounds and pre-holiday perimeter checks at least 10 days before the holiday period begins."
+        ]
+      },
+      "fire-safety-refresher-2026": {
+        "title": "Quarterly Fire-Watch & Extinguisher Refresher Drills Underway",
+        "date": "Sample Notice · Training",
+        "category": "Training Academy",
+        "summary": "Industrial and residential gate guards are completing updated PASS extinguisher and emergency evacuation drills.",
+        "body": [
+          "As part of our ongoing training cycle, post guards assigned to RMG factories, hospitals and multi-storey offices are completing practical fire-alarm response, emergency-exit unlocking and muster-point crowd control refreshers.",
+          "Every drill completion is signed off by field supervisors before guards are assigned to high-occupancy industrial sites."
+        ]
+      }
+    }
+  },
+  "legalPages": {
+    "privacy": {
+      "title": "Privacy Policy",
+      "lead": "How we collect, minimise and protect enquiry and applicant data in line with Bangladesh's Personal Data Protection Ordinance 2025.",
+      "updated": "Draft preview — confirm with legal counsel prior to public launch.",
+      "draftNotice": "Placeholder legal draft: review and insert your registered company entity name, data-protection contact email and retention schedule before going live.",
+      "sections": [
+        { "heading": "1. Data Minimisation", "body": "We collect only the minimum contact details needed to schedule a site survey, respond to an enquiry, or invite a job candidate for an in-person interview. We never collect National ID numbers, medical records, or police certificates through public web forms." },
+        { "heading": "2. Purpose & Consent", "body": "Information submitted via quote, contact or guard application forms is used strictly for the stated operational or recruitment purpose and never sold or shared with third-party marketers." },
+        { "heading": "3. Retention & Access Rights", "body": "Prospective enquiry and application records are retained only for the period required to complete service onboarding or recruitment review. You may request correction or deletion of your contact details via our official email or hotline." }
+      ]
+    },
+    "terms": {
+      "title": "Terms of Service",
+      "lead": "General terms governing use of this website and preliminary security service enquiries.",
+      "updated": "Draft preview — confirm with legal counsel prior to public launch.",
+      "draftNotice": "Placeholder legal draft: review with your legal counsel before launch.",
+      "sections": [
+        { "heading": "1. Informational Estimates & Contracts", "body": "Information and preliminary estimates presented on this website are for planning guidance only. Binding guard deployments, post counts and pricing take effect solely upon a signed written service contract following a physical site survey." },
+        { "heading": "2. Scope of Services", "body": "Services covered by this website are limited to licensed unarmed manpower guarding, supervision and event crowd management in Bangladesh." },
+        { "heading": "3. Zero Recruitment-Fee Policy", "body": "No third party is authorised to collect fees on our behalf for guard employment. Any unauthorised solicitation is invalid and should be reported immediately." }
+      ]
+    }
+  },
+  "festive": {
+    "close": "Dismiss notice",
+    "ctaEid": "Book Eid holiday security",
+    "occasions": {
+      "feb21": { "title": "21 February — Shaheed Dibosh & International Mother Language Day", "message": "With deep respect, we remember the martyrs of the 1952 Language Movement.", "tone": "solemn" },
+      "mar26": { "title": "26 March — Independence & National Day", "message": "Respectful greetings on Bangladesh's Independence Day. Our 24/7 operations desk remains on duty.", "tone": "national" },
+      "apr14": { "title": "Pohela Boishakh — Shubho Noboborsho", "message": "Warm Bangla New Year greetings to all clients, partners and security personnel.", "tone": "festive" },
+      "eidFitr": { "title": "Eid Mubarak — Eid-ul-Fitr", "message": "Travelling or closing your factory over Eid? Arrange extra holiday guards and night supervision in advance.", "tone": "eid" },
+      "eidAzha": { "title": "Eid Mubarak — Eid-ul-Azha", "message": "Keep factories, offices and apartments protected during the long Eid-ul-Azha break with dedicated relief guards.", "tone": "eid" },
+      "durgaPuja": { "title": "Sharadiya Durga Puja Greetings", "message": "Warm greetings to all celebrating Durga Puja; event and premise teams are ready around the clock.", "tone": "festive" },
+      "dec16": { "title": "16 December — Victory Day", "message": "With solemn pride, we honour the heroes of 1971 on Bangladesh's Victory Day.", "tone": "national" }
+    }
+  },
+  "decisionEngine": {
+    "quotePage": {
+      "title": "Smart Security Planner & Quote",
+      "lead": "Configure your site profile below to receive an instant recommended guard headcount, shift structure, supervisor ratio and preliminary monthly BDT estimate before booking a free physical survey.",
+      "presetsLabel": "Quick smart presets",
+      "presets": {
+        "rmgAudit": "RMG Buyer-Audit Standard",
+        "eidSurge": "Eid Holiday Surge Cover",
+        "corporateTower": "Corporate HQ Lobby + Night",
+        "apartment247": "Apartment 24/7 Gate"
+      },
+      "steps": {
+        "site": "1. Site & Scale",
+        "schedule": "2. Shifts & Compliance",
+        "location": "3. Location & Request"
+      },
+      "fields": {
+        "siteType": "Premises type",
+        "siteTypes": {
+          "rmg": "RMG / Industrial Factory",
+          "bank": "Bank Branch / ATM Booth",
+          "corporate": "Corporate / NGO Office",
+          "residential": "Apartment / Housing Society",
+          "healthcare": "Hospital / Clinic",
+          "education": "School / University Campus",
+          "event": "Event / Conference Venue"
+        },
+        "gates": "Entry / loading gates",
+        "floorsOrSize": "Floors or facility blocks",
+        "coverageWindow": "Coverage window",
+        "coverageWindows": {
+          "24x7": "24/7 Year-Round",
+          "daytime": "Daytime Business Hours",
+          "eid-surge": "Eid / Holiday Surge (Short-Term)"
+        },
+        "shiftModel": "Shift rotation",
+        "shiftModels": {
+          "8h": "8-Hour (3 shifts/day — highest alertness)",
+          "12h": "12-Hour (2 shifts/day)"
+        },
+        "femaleSearch": "Include female guards for women worker/visitor screening",
+        "bilingualReception": "Include Bangla + working English front-desk concierge",
+        "fireWatch": "Require Fire-Watch & evacuation-certified guards",
+        "division": "Division",
+        "district": "District",
+        "thana": "Thana / Zone",
+        "orgName": "Organisation or building name",
+        "contactName": "Your name",
+        "mobile": "Mobile number (e.g. 017XXXXXXXX)",
+        "consent": "I consent to my contact details being used to schedule a free site survey under the Privacy Policy.",
+        "submitSurvey": "Book Free Physical Site Survey"
+      },
+      "output": {
+        "badge": "Smart Deployment Blueprint",
+        "totalGuards": "Recommended total guards",
+        "guardsUnit": "guards",
+        "perShift": "Active posts per shift",
+        "shiftsPerDay": "Shifts per day",
+        "supervision": "Supervision model",
+        "onsiteDaily": "Dedicated site supervisor(s)",
+        "field4x": "Field handler checks 4×/week (day & night)",
+        "field2x": "Field handler checks 2×/week",
+        "breakdownTitle": "Post-by-post allocation",
+        "gate": "Gate & entry control",
+        "patrol": "Perimeter & floor patrol",
+        "reception": "Reception / concierge desk",
+        "female": "Female search & screening lane",
+        "relief": "Standby relief buffer",
+        "budgetTitle": "Preliminary monthly BDT estimate (sample band)",
+        "budgetNote": "Preliminary planning estimate per month; final contract pricing is confirmed in writing after a free physical site survey.",
+        "advisories": {
+          "optimal-8h": "8-hour rotation maintains peak alertness across long gate shifts.",
+          "fatigue-caution-12h": "Advisory: 12-hour 24/7 shifts can increase fatigue on busy factory or bank gates; 8-hour rotation is recommended for high-audit sites.",
+          "event-short-term": "Short-term shift model calculated; pre-event venue walkthrough included."
+        },
+        "tags": {
+          "female-search": "Female search compliant",
+          "fire-watch": "Fire-watch certified",
+          "rmg-audit": "RMG buyer-audit logs",
+          "bilingual-desk": "Bilingual front desk",
+          "eid-surge": "Eid holiday reinforcement"
+        },
+        "printBtn": "Print / Save Proposal PDF",
+        "whatsappBtn": "Send Plan via WhatsApp",
+        "surveyDoneTitle": "Site Survey Request Logged (Preview)",
+        "surveyDoneText": "Your calculated blueprint is attached below. In production, our Dhaka/Chattogram operations officer contacts you within 1 working day.",
+        "refLabel": "Blueprint Reference"
+      },
+      "otherToolsTitle": "More Smart Decision Tools",
+      "riskAuditLink": "Run 2-Minute Site Risk Self-Audit",
+      "verifyLink": "Verify a Guard Badge / QR"
+    },
+    "riskAudit": {
+      "title": "Site Risk & Vulnerability Self-Audit",
+      "lead": "Answer 10 operational questions to generate an instant Security Readiness Score (0–100) and prioritized mitigation actions.",
+      "options": {
+        "yes": "Yes, always",
+        "partial": "Partially / inconsistent",
+        "no": "No / not yet"
+      },
+      "scoreTitle": "Your Site Security Readiness Score",
+      "grades": {
+        "strong": "Strong Baseline — Minor Fine-Tuning",
+        "moderate": "Moderate Exposure — Action Recommended",
+        "critical": "High Vulnerability — Immediate Survey Advised"
+      },
+      "categories": {
+        "perimeter": "Perimeter & Lighting",
+        "access": "Gate & Access Control",
+        "fireEmergency": "Fire & Emergency",
+        "continuity": "Supervision & Continuity"
+      },
+      "gapsTitle": "Prioritized Gaps to Fix",
+      "noGaps": "All 10 baseline controls are in place. Consider periodic surprise supervisor audits to sustain standards.",
+      "ctaButton": "Build Guard Plan for These Gaps",
+      "questions": {
+        "q1": { "q": "Are rear gates, loading bays and perimeter walls adequately lit throughout the night?", "fix": "Add night floodlighting and scheduled hourly guard perimeter patrols." },
+        "q2": { "q": "Are blind spots (basements, rooftops, generator rooms) inspected on a written timetable?", "fix": "Introduce timed patrol checkpoints covering basements, rooftops and utility rooms." },
+        "q3": { "q": "Is every non-staff visitor, contractor and delivery rider logged with ID check before entry?", "fix": "Enforce mandatory gate visitor registers and courier-drop zones." },
+        "q4": { "q": "Are female staff and female visitors screened by trained female security guards?", "fix": "Deploy trained female guards at dedicated screening lanes." },
+        "q5": { "q": "Do outbound goods vehicles require a signed gate pass matched against dispatch records?", "fix": "Implement dual-signature material-gate logs for all outgoing vehicles." },
+        "q6": { "q": "Are emergency fire exits unlocked from inside and kept free of storage cartons 24/7?", "fix": "Assign fire-watch guard rounds to verify unobstructed emergency exits every shift." },
+        "q7": { "q": "Can on-duty guards operate fire extinguishers (PASS method) and guide muster evacuation?", "fix": "Mandate practical fire-safety & evacuation video + drill certification before posting." },
+        "q8": { "q": "Are night-shift guards inspected unannounced by a supervisor at least multiple times a week?", "fix": "Add surprise night supervisor checks with signed logbook verification." },
+        "q9": { "q": "Is a trained relief guard available when a regular guard takes leave or falls ill?", "fix": "Include a standby relief guard buffer so posts are never left unmanned." },
+        "q10": { "q": "Do you have a reinforced guarding plan for Eid and long public-holiday shutdowns?", "fix": "Schedule Eid-holiday surge guards and extra night checks 10 days before holidays." }
+      }
+    },
+    "verifier": {
+      "title": "Guard Badge & QR Authenticity Verifier",
+      "lead": "Enter a guard's Badge ID (or scan their ID QR code) to confirm active employment, current site assignment and verified clearances — protecting privacy under PDPO 2025.",
+      "placeholder": "Enter Badge ID (e.g. BDG-1042)",
+      "verifyBtn": "Verify Guard",
+      "samplesLabel": "Try sample badges:",
+      "notFoundTitle": "Badge ID Not Found",
+      "notFoundText": "No active guard record matched that code. Call our 24/7 hotline immediately if someone presents an unverified ID card.",
+      "statusActive": "Active Duty — Verified",
+      "statusLeave": "On Scheduled Leave — Verified Employee",
+      "tierLabel": "Rank Tier",
+      "tiers": {
+        "trainee": "Trainee",
+        "bronze": "Bronze Certified",
+        "silver": "Silver Senior",
+        "gold": "Gold Lead Guard",
+        "platinum": "Platinum Supervisor-Track"
+      },
+      "ratingLabel": "Composite Rating",
+      "experienceLabel": "Experience",
+      "yearsUnit": "yrs",
+      "shiftsLabel": "Verified Shifts",
+      "assignedSiteLabel": "Current Authorised Assignment",
+      "handlerLabel": "Assigned Field Handler",
+      "clearancesTitle": "Verified Compliance Seals (Raw PII Protected)",
+      "seals": {
+        "nid": "NID Verified",
+        "police": "Police Clearance",
+        "medical": "Medical Fit",
+        "fire": "Fire Safety Certified"
+      },
+      "privacyFooter": "Per Bangladesh Personal Data Protection Ordinance 2025, raw NID numbers, home addresses and medical files are never exposed publicly."
+    }
+  },
+  "threeD": {
+    "controls": {
+      "dragHint": "Drag to orbit · Click pins to inspect",
+      "resetView": "Reset camera",
+      "mode3d": "3D Scene",
+      "mode2d": "2D Blueprint",
+      "dayShift": "Day Shift",
+      "nightShift": "Night Shift",
+      "prevPoint": "Previous checkpoint",
+      "nextPoint": "Next checkpoint"
+    },
+    "heroDiorama": {
+      "title": "Live 3D Guard Post Diorama",
+      "subtitle": "Toggle Day / Night shift or click gate checkpoints",
+      "hotspots": {
+        "boom": { "label": "Boom Barrier & Vehicle Check", "detail": "Incoming trucks and cars stop at the striped barrier while the gate guard logs vehicle numbers and dispatches." },
+        "booth": { "label": "Guard Booth & Occurrence Log", "detail": "24/7 manned control cabin holding visitor registers, emergency hotline card and supervisor visit sign-off book." },
+        "femaleLane": { "label": "Female Screening Lane", "detail": "Dedicated lane staffed by trained female guards for respectful bag and personnel checks at factories and offices." },
+        "mast": { "label": "Night Floodlight & Patrol Beacon", "detail": "High-visibility lighting and reflective guard vests ensure clear perimeter oversight during 10 PM – 6 AM shifts." }
+      }
+    },
+    "siteExplorer": {
+      "eyebrow": "Interactive 3D Site Architecture",
+      "title": "See how guards cover real-life Bangladeshi premises",
+      "lead": "Switch between real site environments and inspect every post, blind spot and SOP before requesting a physical survey.",
+      "sites": {
+        "rmg": {
+          "tab": "RMG Factory Gate",
+          "summary": "Multi-lane worker entry, female screening, material gate and emergency fire-exit watch.",
+          "hotspots": {
+            "mainGate": { "label": "Worker & Visitor Main Gate", "detail": "ID verification and shift-change crowd pacing without blocking entry flow." },
+            "femaleCheck": { "label": "Female Guard Search Booth", "detail": "Separate, privacy-screened lane staffed by female guards for women garment workers." },
+            "loadingBay": { "label": "Material & Truck Loading Bay", "detail": "Dual-check dispatch challan and seal inspection before any cargo vehicle exits." },
+            "fireExit": { "label": "Emergency Fire Exit Watch", "detail": "Hourly checks ensuring push-bar exits stay unlocked from inside and free of cartons." }
+          }
+        },
+        "corporate": {
+          "tab": "Corporate Tower Lobby",
+          "summary": "Courteous concierge reception, turnstile pass check, courier desk and basement patrol.",
+          "hotspots": {
+            "reception": { "label": "Front-Desk Concierge Post", "detail": "Bilingual guard greets guests, verifies photo ID and issues temporary visitor badges." },
+            "turnstile": { "label": "Turnstile & Lift Lobby", "detail": "Prevents tailgating into executive floors during peak morning arrival." },
+            "courier": { "label": "Parcel & Courier Drop", "detail": "Logs all commercial and food deliveries at ground level without floor intrusion." },
+            "basement": { "label": "Basement Parking Ramp", "detail": "Vehicle entry mirror check and scheduled after-hours basement rounds." }
+          }
+        },
+        "bank": {
+          "tab": "Bank Branch & ATM",
+          "summary": "Two-person branch opening routine, banking-hall queue guidance and 24/7 ATM vestibule cover.",
+          "hotspots": {
+            "branchDoor": { "label": "Branch Entrance & Queue", "detail": "Polite unarmed guard monitors entry flow and coordinates morning opening checks." },
+            "atmVestibule": { "label": "24-Hour ATM Vestibule", "detail": "Continuous vigilance against card-skimming devices, loitering or tailgating." },
+            "nightCheck": { "label": "Night Supervisor Checkpoint", "detail": "Unannounced night supervisor visits signed in the booth inspection register." }
+          }
+        },
+        "residential": {
+          "tab": "Apartment Complex",
+          "summary": "Intercom visitor confirmation, delivery control, basement parking and rooftop night patrol.",
+          "hotspots": {
+            "mainArch": { "label": "Main Gate & Intercom Desk", "detail": "Every guest, tradesperson and delivery rider confirmed via flat intercom before entry." },
+            "parking": { "label": "Ground / Basement Parking", "detail": "Night patrol verifies locked vehicle doors and generator/pump rooms hourly." },
+            "rooftop": { "label": "Rooftop & Boundary Wall", "detail": "Timed night rounds check rooftop doors and perimeter floodlights." }
+          }
+        }
+      }
+    },
+    "equipmentInspector": {
+      "eyebrow": "3D Turnout & Kit Standard",
+      "title": "Equipped for vigilance — strictly unarmed",
+      "lead": "Rotate the 3D kit station or select any item to inspect what every deployed guard carries on duty.",
+      "items": {
+        "uniform": { "label": "Smart Uniform & Reflective Vest", "detail": "Clean, tailored uniform with high-visibility night vest and polished boots for clear authority." },
+        "qrBadge": { "label": "QR Photo Verification Badge", "detail": "Tamper-evident ID card linked to our live /verify registry so clients can confirm employment in seconds." },
+        "torch": { "label": "Heavy-Duty LED Torch", "detail": "Rechargeable long-beam torch for night perimeter, basement and factory loading-bay rounds." },
+        "logbook": { "label": "Occurrence Logbook & NFC Tag", "detail": "Written post register paired with patrol checkpoint verification for supervisor audits." },
+        "whistleRadio": { "label": "Whistle & Two-Way Radio", "detail": "Immediate audible alert and direct radio link between main gates, loading bays and post commander." }
+      }
+    },
+    "coverageMap": {
+      "eyebrow": "Interactive 3D Bangladesh Operations",
+      "title": "Nationwide deployment coverage across 8 divisions",
+      "lead": "Select any division on the 3D Bangladesh map to inspect district reach, active offices and rapid deployment capability.",
+      "hqBadge": "HQ & 24/7 Control Desk",
+      "branchBadge": "Regional Branch",
+      "deployableBadge": "Rapid Mobile Deployment",
+      "districtsLabel": "Districts served",
+      "deployTimeLabel": "Standard mobilisation",
+      "deployMetro": "24 – 72 hours",
+      "deployRegional": "3 – 5 days",
+      "pageTitle": "Service Areas — All 8 Divisions & 64 Districts",
+      "pageLead": "Operating from Dhaka HQ and Chattogram Branch with verified guards deployable across every division of Bangladesh."
+    }
+  },
+  "portal": {
+    "navLabel": "Staff & Client Portal",
+    "title": "Guard, Handler & Client Operations Portal",
+    "lead": "Verified guard career passports, previous company work history, weighted ranking & reviews, handler field inspections, and video training certification.",
+    "login": {
+      "heading": "Sign in to the Portal",
+      "subheading": "Preview mode supports instant role switching or Bangladesh mobile + OTP (123456).",
+      "quickSwitch": "Instant Preview Role Sign-In",
+      "phoneLabel": "Mobile number",
+      "otpLabel": "Verification OTP (preview: 123456)",
+      "signInBtn": "Sign In",
+      "signOutBtn": "Sign Out",
+      "roles": {
+        "guard": "Security Guard",
+        "handler": "Field Handler / Supervisor",
+        "client": "Client Company Manager",
+        "admin": "Operations Admin"
+      }
+    },
+    "tabs": {
+      "passport": "Profile & Work History",
+      "reviews": "Reviews, Ranking & Feedback",
+      "handlerDesk": "Handler Field Ops",
+      "clientDesk": "Client Feedback Desk",
+      "adminDesk": "Moderation, Matching & Audit",
+      "trainingLink": "Video Training Academy"
+    },
+    "passport": {
+      "selectGuard": "Viewing Guard Passport",
+      "badgeCode": "Badge ID",
+      "compositeScore": "Composite Rank Score",
+      "attendance": "Attendance",
+      "punctuality": "Punctuality",
+      "yearsService": "Service",
+      "handlerLabel": "Assigned Field Handler",
+      "printIdBtn": "Print QR ID Card",
+      "verifyPublicLink": "Open Public QR Verification",
+      "vettingTitle": "Verified Compliance Seals",
+      "pdpoNote": "PDPO 2025 Protection: Raw NID and medical documents are restricted to Operations Admin only.",
+      "vettingItems": {
+        "nid": "National ID Verified",
+        "police": "Police Clearance Current",
+        "medical": "Medical Fitness Cleared",
+        "reference": "References Checked"
+      },
+      "historyTitle": "Verified Previous Work History (Deployment Ledger)",
+      "shiftsLabel": "shifts",
+      "signoffLabel": "Handler Sign-off",
+      "statuses": {
+        "active": "Active Duty",
+        "completed": "Contract Completed",
+        "promoted": "Completed & Promoted",
+        "transferred": "Transferred"
+      }
+    },
+    "reviews": {
+      "title": "Ranking Formula & Previous Company Feedback",
+      "formulaNote": "Composite Score = 45% Approved Client Reviews + 35% Handler Field Inspections + 20% Attendance & Video Training.",
+      "criteriaTitle": "5-Criteria Weighted Rubric",
+      "criteria": {
+        "punctuality": "Punctuality & Attendance (25%)",
+        "turnout": "Uniform & Turnout (20%)",
+        "protocol": "Protocol & SOP Compliance (25%)",
+        "conduct": "Respectful Conduct (15%)",
+        "incidentReadiness": "Incident Readiness (15%)"
+      },
+      "wouldRehire": "Client would re-hire / recommend",
+      "statusBadges": {
+        "approved": "Verified & Published",
+        "pending": "Pending Moderation",
+        "flagged": "Flagged"
+      },
+      "appealBtn": "Submit Fairness Appeal",
+      "appealPlaceholder": "Explain context or evidence for Operations review...",
+      "appealSubmit": "Send Appeal to Operations",
+      "appealSubmitted": "Appeal under Operations review",
+      "appealResolved": "Appeal reviewed by Operations",
+      "welfareTitle": "Anonymous Handler Welfare Pulse",
+      "welfareLead": "Guards rate their handler on fairness, timely relief and respect (your identity is never shared with the handler).",
+      "welfareFairness": "Fair treatment",
+      "welfareRelief": "Timely leave & relief",
+      "welfareRespect": "Respectful communication",
+      "welfareComment": "Optional feedback for Operations...",
+      "welfareSubmit": "Submit Anonymous Pulse",
+      "welfareDone": "Thank you — anonymous welfare score updated."
+    },
+    "handlerDesk": {
+      "profileTitle": "Handler Supervision Portfolio",
+      "inspectionSla": "Inspection SLA",
+      "clientRetention": "Client Retention",
+      "welfareScore": "Guard Welfare Score",
+      "activeSites": "Active Sites",
+      "logInspectionTitle": "Log Field Site Inspection",
+      "selectSite": "Site",
+      "selectGuard": "Guard on duty",
+      "shiftPeriod": "Shift",
+      "day": "Day Shift",
+      "night": "Night Shift",
+      "checkInMethod": "Verification method",
+      "turnoutOk": "Uniform, badge & alertness satisfactory",
+      "logbookSigned": "Physical post occurrence logbook signed",
+      "notesLabel": "Inspection notes",
+      "submitInspection": "Save Field Inspection",
+      "recentInspections": "Recent Field Inspections"
+    },
+    "clientDesk": {
+      "title": "Submit Company Review & Feedback",
+      "lead": "Rate deployed guards across the 5 operational criteria. Verified feedback updates the guard's permanent work record and ranking.",
+      "selectDeployment": "Select guard & deployment",
+      "commentLabel": "Written feedback from your organisation",
+      "wouldRehireLabel": "Would re-hire / recommend this guard for future contracts",
+      "submitReview": "Submit Company Feedback",
+      "savedMsg": "Feedback recorded and weighted score updated."
+    },
+    "adminDesk": {
+      "moderationTitle": "Review Moderation & Fairness Appeals Queue",
+      "approveBtn": "Approve",
+      "flagBtn": "Flag",
+      "resolveAppealBtn": "Resolve & Adjust",
+      "auditTitle": "Immutable Operations Audit Trail",
+      "matchingTitle": "Smart Guard-to-Site Matcher",
+      "matchingLead": "Filter and rank available guards by required sector specialization and district.",
+      "matchSkill": "Required specialization",
+      "matchSkills": {
+        "rmg-audit": "RMG Buyer-Audit Ready",
+        "female-search": "Female Search Protocol",
+        "fire-watch": "Fire-Watch Certified",
+        "bilingual-desk": "Bilingual Corporate Reception",
+        "gate-control": "Gate & Material Control"
+      },
+      "matchRun": "Rank Best Matches",
+      "matchScore": "Match Fit"
+    }
+  },
+  "trainingPage": {
+    "title": "Security Personnel Video Training Academy",
+    "lead": "Bangla-first video training modules with low-data playback, scrub-lock attention checks, audio-assisted scenario quizzes, and practical Handler field sign-off.",
+    "portalNotice": "Sign in as a Guard or Handler in the Portal to save video progress, earn certificates, or sign off field drills.",
+    "goPortalBtn": "Open Portal Sign-In",
+    "tracksTitle": "5-Track Core & Sector Curriculum",
+    "player": {
+      "play": "Play Lesson",
+      "pause": "Pause",
+      "dataSaver": "360p Data Saver",
+      "hdMode": "720p HD",
+      "subtitles": "Subtitles",
+      "scrubLocked": "First-watch scrub-lock active — watch lesson sequentially to unlock quiz",
+      "checkpointBadge": "Mid-Video Attention Checkpoint",
+      "checkpointConfirm": "Confirm & Continue Lesson",
+      "takeawaysTitle": "Key SOP Takeaways (Field Cheat-Sheet)",
+      "printSheet": "Print 1-Page SOP Sheet",
+      "durationUnit": "min"
+    },
+    "quiz": {
+      "title": "Scenario Comprehension Quiz (80% Pass Required)",
+      "lockedNote": "Complete the lesson video and attention checkpoint above to unlock this quiz.",
+      "readAloud": "Listen in Bangla/English",
+      "submitBtn": "Submit Quiz Answers",
+      "passedBadge": "Theory Passed",
+      "failedMsg": "Score below 80% — review the lesson takeaways and try again.",
+      "scoreLabel": "Quiz Score"
+    },
+    "certification": {
+      "pendingHandler": "Theory passed — awaiting Handler practical field drill sign-off",
+      "certifiedBadge": "Certified",
+      "handlerSignoffTitle": "Handler Practical Field Sign-Off",
+      "handlerSignoffBtn": "Verify Field Drill & Issue Certificate",
+      "remedialBadge": "Remedial Refresher Assigned",
+      "noSignInHint": "Guest preview mode: sign in via Portal to persist quiz & certificate records."
+    }
+  },
+  "contactPage": {
+    "title": "Contact Us — Dhaka HQ & Chattogram Branch",
+    "lead": "24/7 operations hotline for urgent deployment or incidents, and Saturday–Thursday office hours for corporate proposals and walk-in guard recruitment.",
+    "formTitle": "Send an Enquiry",
+    "fields": {
+      "name": "Your name",
+      "organisation": "Organisation / Building (optional)",
+      "mobile": "Mobile number (e.g. 017XXXXXXXX)",
+      "topic": "Enquiry topic",
+      "topics": ["Request site survey / quote", "Existing client support", "Guard recruitment verification", "General enquiry"],
+      "message": "How can we help?",
+      "consent": "I consent to my contact details being used solely to respond to this enquiry under the Privacy Policy.",
+      "submit": "Send Message"
+    },
+    "sentTitle": "Enquiry Received",
+    "sentText": "Your message has been logged with a reference ID. For urgent site assistance, please call our 24/7 hotline directly.",
+    "refLabel": "Reference ID"
   }
 }

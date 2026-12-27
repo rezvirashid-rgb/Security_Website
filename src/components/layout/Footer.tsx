@@ -17,6 +17,8 @@ export function Footer({ locale, d }: { locale: Locale; d: Dictionary }) {
     { href: p("/training"), label: d.nav.training },
     { href: p("/clients"), label: d.footer.clients },
     { href: p("/coverage"), label: d.footer.coverage },
+    { href: p("/tools/risk-audit"), label: d.decisionEngine.quotePage.riskAuditLink },
+    { href: p("/verify"), label: d.decisionEngine.quotePage.verifyLink },
     { href: p("/careers"), label: d.nav.careers },
     { href: p("/news"), label: d.footer.news },
     { href: p("/faq"), label: d.footer.faq },

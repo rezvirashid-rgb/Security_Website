@@ -4,7 +4,7 @@ import type { Dictionary } from "@/i18n/dictionaries";
 import { ButtonLink } from "@/components/ui/ButtonLink";
 import { Container } from "@/components/ui/Container";
 import { Icon } from "@/components/ui/Icon";
-import { PhotoPlaceholder } from "@/components/ui/PhotoPlaceholder";
+import { HeroGuardDiorama } from "@/components/three/HeroGuardDiorama";
 
 export function Hero({ locale, d }: { locale: Locale; d: Dictionary }) {
   const h = d.home.hero;
@@ -41,26 +41,28 @@ export function Hero({ locale, d }: { locale: Locale; d: Dictionary }) {
         </div>
 
         <div className="relative lg:col-span-5">
-          <PhotoPlaceholder caption={h.photo} className="aspect-[4/5] w-full border border-white/10 shadow-lift" />
-          <div className="absolute -bottom-6 -left-4 flex max-w-[17rem] items-center gap-3 rounded-xl bg-white p-4 text-navy-900 shadow-lift sm:-left-8">
-            <span className="grid size-11 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-700">
-              <Icon name="shield-check" className="size-6" />
-            </span>
-            <span className="leading-snug">
-              <span className="block text-sm font-semibold">{d.licence.licensedBy}</span>
-              <span className="mt-0.5 block text-xs text-ink-500">
-                {d.licence.number}: <span className="font-mono whitespace-nowrap">{site.licences.moha}</span>
+          <HeroGuardDiorama d={d} />
+          <div className="mt-4 flex flex-wrap items-center justify-between gap-3">
+            <div className="flex items-center gap-3 rounded-xl bg-white px-4 py-3 text-navy-900 shadow-lift">
+              <span className="grid size-10 shrink-0 place-items-center rounded-lg bg-brand-50 text-brand-700">
+                <Icon name="shield-check" className="size-5" />
               </span>
-            </span>
-          </div>
-          <div className="absolute -top-4 -right-2 hidden items-center gap-2.5 rounded-xl bg-navy-950/90 px-4 py-3 shadow-lift ring-1 ring-white/10 sm:flex">
-            <span className="relative flex size-2.5">
-              <span className="absolute inline-flex size-full animate-ping rounded-full bg-alert-600 opacity-70" />
-              <span className="relative inline-flex size-2.5 rounded-full bg-alert-600" />
-            </span>
-            <span className="text-sm">
-              {d.cta.hotline} <strong className="text-gold-300">{site.hotline.display}</strong>
-            </span>
+              <span className="leading-snug">
+                <span className="block text-xs font-semibold">{d.licence.licensedBy}</span>
+                <span className="block text-xs text-ink-500">
+                  {d.licence.number}: <span className="font-mono whitespace-nowrap">{site.licences.moha}</span>
+                </span>
+              </span>
+            </div>
+            <div className="flex items-center gap-2.5 rounded-xl bg-navy-950/90 px-4 py-3 shadow-lift ring-1 ring-white/10">
+              <span className="relative flex size-2.5">
+                <span className="absolute inline-flex size-full animate-ping rounded-full bg-alert-600 opacity-70" />
+                <span className="relative inline-flex size-2.5 rounded-full bg-alert-600" />
+              </span>
+              <span className="text-sm">
+                {d.cta.hotline} <strong className="text-gold-300">{site.hotline.display}</strong>
+              </span>
+            </div>
           </div>
         </div>
       </Container>
